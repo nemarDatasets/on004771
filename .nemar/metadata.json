@@ -2,12 +2,34 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG/ERP data from a Python Reading Task",
+  "description": "EEG/ERP recordings from 61 participants performing an acceptability judgment task while reading Python code. The dataset supports investigation of brain responses to violations of form and meaning in programming code, in comparison with language-like neural responses. Stimuli were presented in Presentation software, and processing code is provided.",
+  "methods_description": "Participants read Python code and made acceptability judgments while EEG was recorded. Stimuli were administered with Presentation software. Data were processed with the provided code using artifact rejection criteria described in the associated article, and statistics were run in Jamovi.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
     "Chu-Hsuan Kuo": {},
     "Chantel S. Prat": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "programming languages"
+    },
+    {
+      "term": "code reading"
+    },
+    {
+      "term": "acceptability judgment"
+    },
+    {
+      "term": "language processing"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds004771.v1.0.0",
@@ -32,12 +54,12 @@
       "award_title": "Cognitive Science of Learning program"
     }
   ],
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "1.36 GB (142 files)"
   ],
   "formats": [
     ".exp",
@@ -50,28 +72,6 @@
     ".tsv",
     ".txt",
     ".xlsx"
-  ],
-  "description": "EEG/ERP recordings from 61 participants performing an acceptability judgment task on Python code snippets. The task probed brain responses to violations of form and meaning when programmers read code, to test whether they resemble language-like responses. The dataset includes participant information flagging which individuals were retained after artifact rejection, along with processing code.",
-  "methods_description": "Stimuli were administered in Presentation while EEG was recorded during a Python code reading task with acceptability judgments. Of 62 recruited participants, one did not complete the EEG session and was excluded. Artifact rejection criteria determined inclusion in the final analyses, and statistics were run in Jamovi.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "programming"
-    },
-    {
-      "term": "code comprehension"
-    },
-    {
-      "term": "acceptability judgment"
-    },
-    {
-      "term": "language"
-    }
   ],
   "source_hash": "a3d078aa3ebaac77f51a06ead9aaf3583d478c362220e521bd1bfb91ae675306"
 }
