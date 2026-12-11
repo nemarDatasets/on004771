@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG/ERP data from a Python Reading Task",
-  "description": "EEG/ERP recordings from 61 participants performing an acceptability judgment task while reading Python code. The dataset supports investigation of brain responses to violations of form and meaning in programming code, in comparison with language-like neural responses. Stimuli were presented in Presentation software, and processing code is provided.",
-  "methods_description": "Participants read Python code and made acceptability judgments while EEG was recorded. Stimuli were administered with Presentation software. Data were processed with the provided code using artifact rejection criteria described in the associated article, and statistics were run in Jamovi.",
+  "description": "EEG/ERP recordings from 61 participants performing a Python code reading task with acceptability judgments. The dataset supports investigation of brain responses to violations of form and meaning when programmers read code, comparing them to language-like neural responses. Participant information indicates which individuals were included in the final analyses after artifact rejection.",
+  "methods_description": "EEG was recorded while participants read Python code stimuli and made acceptability judgments. Stimuli were delivered using Presentation software. Processing code is provided, and statistics were run in Jamovi.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -21,13 +21,13 @@
       "term": "programming languages"
     },
     {
-      "term": "code reading"
+      "term": "code comprehension"
     },
     {
       "term": "acceptability judgment"
     },
     {
-      "term": "language processing"
+      "term": "reading"
     }
   ],
   "related_identifiers": [
@@ -71,7 +71,8 @@
     ".set",
     ".tsv",
     ".txt",
-    ".xlsx"
+    ".xlsx",
+    ".yml"
   ],
-  "source_hash": "a3d078aa3ebaac77f51a06ead9aaf3583d478c362220e521bd1bfb91ae675306"
+  "source_hash": "8bb1e7978f1d2355266656a120506d1e4dd5ba1f849b970601bcf3ae8fcd1321"
 }
