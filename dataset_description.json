@@ -17,12 +17,13 @@
   "EthicsApprovals": [
     "All experimental procedures were approved by the University of Washington Institutional Review Board"
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds004771.v1.0.0",
+  "DatasetDOI": "10.82901/nemar.on004771",
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds004771.v1.0.0",
       "URL": "https://openneuro.org/datasets/ds004771/versions/1.0.0",
       "Version": "1.0.0"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
